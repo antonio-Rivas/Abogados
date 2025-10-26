@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sedes – RivasCartagena</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .subhero{background: linear-gradient(135deg,#0f172a,#1e293b); color:#fff;}
+    .shadow-soft{box-shadow:0 10px 25px rgba(2,6,23,.08);}
+    .badge-soft{background:#0f172a10; color:#0f172a; border:1px solid #0f172a20;}
+    .contact-chip{border:1px solid #e5e7eb; border-radius:999px; padding:.35rem .7rem;}
+    .office-photo{height:260px; object-fit:cover;}
+    .list-dot li{margin-bottom:.4rem}
+    .list-dot li::marker{color:#6b7280}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html"><i class="bi bi-balance-scale"></i> RivasCartagena</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="equipo.html">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link active" href="sedes.html">Sedes</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-lg-3 px-3" href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="subhero">
+    <div class="container py-5 text-center">
+      <h1 class="fw-bold">Nuestras Sedes</h1>
+      <p class="mb-0">Te atendemos en Barcelona (España) y San Salvador (El Salvador), presencial y online.</p>
+    </div>
+  </header>
+
+  <!-- PESTAÑAS DE SEDES -->
+  <main class="py-5">
+    <div class="container">
+      <ul class="nav nav-tabs" id="sedesTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-bcn" data-bs-toggle="tab" data-bs-target="#pane-bcn" type="button" role="tab" aria-controls="pane-bcn" aria-selected="true">
+            <i class="bi bi-geo-alt me-1"></i>Barcelona, España
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-ss" data-bs-toggle="tab" data-bs-target="#pane-ss" type="button" role="tab" aria-controls="pane-ss" aria-selected="false">
+            <i class="bi bi-geo-alt me-1"></i>San Salvador, El Salvador
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content pt-4" id="sedesTabContent">
+        <!-- BARCELONA -->
+        <div class="tab-pane fade show active" id="pane-bcn" role="tabpanel" aria-labelledby="tab-bcn">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-soft h-100">
+                <img src="https://www.mayerlingschumann.com/wp-content/uploads/2024/07/Paseo_de_gracia_-Mayerling_Schumann.jpg" class="card-img-top office-photo" alt="Oficina Barcelona">
+                <div class="card-body">
+                  <h3 class="h5 fw-bold mb-1">Barcelona – Paseo de Gràcia</h3>
+                  <div class="text-muted small mb-2">Passeig de Gràcia 100, 08008 Barcelona</div>
+                  <div class="row small mb-3">
+                    <div class="col-md-6 mb-2"><i class="bi bi-telephone me-1"></i>+34 600 000 000</div>
+                    <div class="col-md-6 mb-2"><i class="bi bi-whatsapp me-1"></i>+34 600 000 000</div>
+                    <div class="col-md-6"><i class="bi bi-envelope me-1"></i>barcelona@lexandnot.com</div>
+                    <div class="col-md-6"><i class="bi bi-clock me-1"></i>Lun–Vie · 9:00–18:00</div>
+                  </div>
+                  <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                    <iframe src="https://www.google.com/maps?q=Passeig%20de%20Gr%C3%A0cia%20100,%20Barcelona&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                  <div class="mt-3 d-flex flex-wrap gap-2">
+                    <span class="contact-chip"><i class="bi bi-bus-front me-1"></i>Metro L2/L3/L4 (Passeig de Gràcia)</span>
+                    <span class="contact-chip"><i class="bi bi-car-front me-1"></i>Parking privado (2h gratis)</span>
+                    <span class="contact-chip"><i class="bi bi-universal-access me-1"></i>Acceso PMR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Info adicional BCN -->
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-soft mb-4">
+                <div class="card-body">
+                  <h4 class="h6 fw-bold mb-3">Servicios con mayor demanda en Barcelona</h4>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-3 h-100">
+                        <span class="badge badge-soft mb-2">Civil & Familia</span>
+                        <ul class="list-dot small mb-0">
+                          <li>Herencias con bienes en ES–SV</li>
+                          <li>Divorcios de mutuo acuerdo</li>
+                          <li>Contratos de alquiler y desahucios</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-3 h-100">
+                        <span class="badge badge-soft mb-2">Mercantil</span>
+                        <ul class="list-dot small mb-0">
+                          <li>Constitución de sociedades</li>
+                          <li>Registro de marca y PI</li>
+                          <li>Contratos comerciales (NDA, SaaS)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card border-0 shadow-soft">
+                <div class="card-body">
+                  <h4 class="h6 fw-bold mb-3">Información práctica</h4>
+                  <div class="accordion" id="acc-bcn">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#bcn1">Cómo llegar</button>
+                      </h2>
+                      <div id="bcn1" class="accordion-collapse collapse show" data-bs-parent="#acc-bcn">
+                        <div class="accordion-body small">
+                          Metro Passeig de Gràcia (L2/L3/L4) y buses 7, 22, 24, V17. Parking privado con 2 horas de cortesía para clientes (solicita validación en recepción).
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bcn2">Documentación habitual</button>
+                      </h2>
+                      <div id="bcn2" class="accordion-collapse collapse" data-bs-parent="#acc-bcn">
+                        <div class="accordion-body small">
+                          DNI/NIE o pasaporte, escrituras (si aplica), certificados de nacimiento/matrimonio, y comprobantes fiscales. Para trámites binacionales, pregunta por el servicio de apostilla y traducción jurada.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bcn3">Modalidad online</button>
+                      </h2>
+                      <div id="bcn3" class="accordion-collapse collapse" data-bs-parent="#acc-bcn">
+                        <div class="accordion-body small">
+                          Consultas por videollamada (Google Meet o Zoom) y firma electrónica cualificada donde proceda. Envío seguro de documentos mediante enlace cifrado.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <a class="btn btn-primary me-2" href="contacto.html"><i class="bi bi-calendar-check me-1"></i>Agendar cita</a>
+                    <a class="btn btn-outline-secondary" href="servicios.html"><i class="bi bi-journal-text me-1"></i>Ver servicios</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> <!-- row -->
+        </div>
+
+        <!-- SAN SALVADOR -->
+        <div class="tab-pane fade" id="pane-ss" role="tabpanel" aria-labelledby="tab-ss">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-soft h-100">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/World_Trade_Center_San_Salvador.jpg/760px-Mapcarta.jpg" class="card-img-top office-photo" alt="Oficina San Salvador">
+                <div class="card-body">
+                  <h3 class="h5 fw-bold mb-1">San Salvador – Col. Escalón</h3>
+                  <div class="text-muted small mb-2">Calle Tal y Tal #123, Col. Escalón, San Salvador</div>
+                  <div class="row small mb-3">
+                    <div class="col-md-6 mb-2"><i class="bi bi-telephone me-1"></i>+503 7000 0000</div>
+                    <div class="col-md-6 mb-2"><i class="bi bi-whatsapp me-1"></i>+503 7000 0000</div>
+                    <div class="col-md-6"><i class="bi bi-envelope me-1"></i>sansalvador@lexandnot.com</div>
+                    <div class="col-md-6"><i class="bi bi-clock me-1"></i>Lun–Vie · 9:00–18:00</div>
+                  </div>
+                  <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                    <iframe src="https://www.google.com/maps?q=Colonia%20Escalon,%20San%20Salvador&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                  <div class="mt-3 d-flex flex-wrap gap-2">
+                    <span class="contact-chip"><i class="bi bi-bus-front me-1"></i>Rutas 30-B, 44-A (parada Escalón)</span>
+                    <span class="contact-chip"><i class="bi bi-car-front me-1"></i>Parqueo propio · Seguridad 24/7</span>
+                    <span class="contact-chip"><i class="bi bi-universal-access me-1"></i>Acceso PMR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Info adicional SS -->
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-soft mb-4">
+                <div class="card-body">
+                  <h4 class="h6 fw-bold mb-3">Servicios con mayor demanda en San Salvador</h4>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-3 h-100">
+                        <span class="badge badge-soft mb-2">Laboral</span>
+                        <ul class="list-dot small mb-0">
+                          <li>Reclamaciones por despido</li>
+                          <li>Conciliaciones ante MTRA</li>
+                          <li>Auditoría laboral para pymes</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-3 h-100">
+                        <span class="badge badge-soft mb-2">Notaría</span>
+                        <ul class="list-dot small mb-0">
+                          <li>Poderes y escrituras</li>
+                          <li>Protocolizaciones y registrales</li>
+                          <li>Apostillas para uso en España</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card border-0 shadow-soft">
+                <div class="card-body">
+                  <h4 class="h6 fw-bold mb-3">Información práctica</h4>
+                  <div class="accordion" id="acc-ss">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ss1">Cómo llegar</button>
+                      </h2>
+                      <div id="ss1" class="accordion-collapse collapse show" data-bs-parent="#acc-ss">
+                        <div class="accordion-body small">
+                          Ubicados en Col. Escalón (zona alta). Paradas de bus cercanas y parqueo propio con seguridad 24/7. A 8 min de la 75 Av. Norte.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss2">Documentación habitual</button>
+                      </h2>
+                      <div id="ss2" class="accordion-collapse collapse" data-bs-parent="#acc-ss">
+                        <div class="accordion-body small">
+                          DUI o pasaporte, NIT/NRC (si aplica), constancias laborales, y documentos originales para cotejo. Para trámites hacia España, gestionamos apostilla y traducción jurada.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss3">Modalidad online</button>
+                      </h2>
+                      <div id="ss3" class="accordion-collapse collapse" data-bs-parent="#acc-ss">
+                        <div class="accordion-body small">
+                          Consultas por videollamada (Meet/Zoom). Envío seguro de archivos con enlace cifrado. Coordinamos firma a distancia cuando la normativa lo permite.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <a class="btn btn-primary me-2" href="contacto.html"><i class="bi bi-calendar-check me-1"></i>Agendar cita</a>
+                    <a class="btn btn-outline-secondary" href="servicios.html"><i class="bi bi-journal-text me-1"></i>Ver servicios</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> <!-- row -->
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOQUE: ATENCIÓN URGENTE / ONLINE -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <div class="p-4 border rounded-4 bg-light h-100">
+              <h2 class="h4 fw-bold mb-2">Atención online y coordinación entre sedes</h2>
+              <p class="text-muted mb-2">Si tu caso involucra España y El Salvador, coordinamos actuaciones bilaterales y te asignamos un punto único de contacto.</p>
+              <ul class="list-dot small mb-0">
+                <li>Videoconsulta inicial sin costo (hasta 30 min).</li>
+                <li>Plan de acción por etapas y presupuesto transparente.</li>
+                <li>Intercambio seguro de documentos y calendario de hitos.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-soft">
+              <div class="card-body">
+                <h3 class="h6 fw-bold">Canales de contacto</h3>
+                <div class="d-flex flex-wrap gap-2 mt-2">
+                  <a href="tel:+34600000000" class="btn btn-outline-dark btn-sm"><i class="bi bi-telephone me-1"></i>Barcelona</a>
+                  <a href="tel:+50370000000" class="btn btn-outline-dark btn-sm"><i class="bi bi-telephone me-1"></i>San Salvador</a>
+                  <a href="mailto:contacto@lexandnot.com" class="btn btn-outline-dark btn-sm"><i class="bi bi-envelope me-1"></i>Email</a>
+                  <a href="contacto.html" class="btn btn-primary btn-sm"><i class="bi bi-calendar-check me-1"></i>Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Casos típicos por sede -->
+        <div class="row g-4 mt-4">
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-soft h-100">
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-2"><i class="bi bi-buildings me-1 text-warning"></i>Casos típicos en Barcelona</h3>
+                <ol class="small mb-0">
+                  <li>Herencia con inmueble en Barcelona y herederos en SV.</li>
+                  <li>Constitución de SL con apertura de filial en SV.</li>
+                  <li>Regularización de contratos de alquiler y desahucio express.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-soft h-100">
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-2"><i class="bi bi-building-gear me-1 text-warning"></i>Casos típicos en San Salvador</h3>
+                <ol class="small mb-0">
+                  <li>Reclamación por despido con cálculo de prestaciones.</li>
+                  <li>Protocolización de documentos para uso en España.</li>
+                  <li>Constitución de SRL y registro de marca local.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- CTA FINAL -->
+  <section class="py-5 bg-primary text-white text-center">
+    <div class="container">
+      <h2 class="fw-bold">Visítanos o agenda una videollamada</h2>
+      <p class="mb-4">Explícanos tu caso en 30 minutos. Te orientamos sin compromiso.</p>
+      <a href="contacto.html" class="btn btn-light btn-lg">Agendar ahora</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-dark text-white text-center">
+    <div class="container small">&copy; <span id="year"></span> RivasCartagena – Bufete de Abogados y Notario</div>
+    <div class="mt-2 small">
+        <a class="text-white text-opacity-75 me-3" href="Paginas/aviso-legal.html">Aviso legal & Privacidad</a>
+        <a class="text-white text-opacity-75" href="Paginas/sedes.html">Sedes</a>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

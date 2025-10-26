@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipo – RivasCartagena</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .member-photo{height:320px; object-fit:cover;}
+    .badge-role{background:#0f172a; color:#fff;}
+    .timeline{border-left:3px solid #e5e7eb; padding-left:1rem;}
+    .timeline .t-item{position:relative; margin-bottom:1rem;}
+    .timeline .t-item::before{
+      content:""; position:absolute; left:-1.2rem; top:.3rem;
+      width:.75rem; height:.75rem; border-radius:50%; background:#0f172a;
+    }
+    .skill-pill{border:1px solid #e5e7eb; border-radius:999px; padding:.25rem .6rem; font-size:.85rem;}
+    .quote{font-style:italic; color:#6b7280;}
+    .cert-logo{height:28px; opacity:.8; filter:grayscale(1); margin-right:.5rem;}
+    .cert-logo:hover{opacity:1; filter:none;}
+    .shadow-soft{box-shadow:0 10px 25px rgba(2,6,23,.08);}
+    .subhero{background: linear-gradient(135deg,#0f172a,#1e293b); color:#fff;}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html"><i class="bi bi-balance-scale"></i> RivasCartagena</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link active" href="equipo.html">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="sedes.html">Sedes</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-lg-3 px-3" href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="subhero">
+    <div class="container py-5 text-center">
+      <h1 class="fw-bold">Nuestro Equipo</h1>
+      <p class="mb-0">Abogados y notarios con experiencia internacional (España–El Salvador).</p>
+    </div>
+  </header>
+
+  <!-- SOCIOS Y NOTARIO -->
+  <main class="py-5">
+    <div class="container">
+      <!-- Miembro 1 -->
+      <div class="row g-4 align-items-center mb-5">
+        <div class="col-lg-5">
+          <img src="https://media.istockphoto.com/id/1587604256/es/foto/retrato-abogada-y-mujer-negra-con-tablet-sonrisa-y-feliz-en-la-oficina-del-lugar-de-trabajo.jpg?s=612x612&w=0&k=20&c=jyalE8Zgyk_86i4JGA6MCh2LQ0xkYvckGi24O0-ecGg=" class="img-fluid rounded-4 shadow-soft member-photo"
+               alt="Socia María Torres">
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <h2 class="h3 fw-bold mb-0">María Torres</h2>
+            <span class="badge badge-role">Socia · Civil & Familia</span>
+          </div>
+          <p class="quote">“Las mejores soluciones nacen del equilibrio entre el derecho y la empatía.”</p>
+          <p class="text-muted">
+            Abogada con 10+ años en litigios civiles y de familia. Ha gestionado más de 300 procesos de herencias,
+            divorcios y mediaciones, con especial enfoque en acuerdos amistosos y protección del interés superior
+            de niñas, niños y adolescentes.
+          </p>
+          <div class="mb-3 d-flex flex-wrap gap-2">
+            <span class="skill-pill"><i class="bi bi-people me-1"></i>Mediación familiar</span>
+            <span class="skill-pill"><i class="bi bi-file-earmark-text me-1"></i>Herencias internacionales</span>
+            <span class="skill-pill"><i class="bi bi-house-door me-1"></i>Arrendamientos</span>
+          </div>
+          <div class="timeline">
+            <div class="t-item">
+              <div class="fw-semibold">Socia · Lex&Not</div>
+              <small class="text-muted">2020–Actualidad · Barcelona / San Salvador</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">Abogada Senior · Bufete Ferrer</div>
+              <small class="text-muted">2016–2020 · Barcelona</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">Máster en Derecho de Familia</div>
+              <small class="text-muted">2015 · Universitat de Barcelona</small>
+            </div>
+          </div>
+          <div class="mt-3 d-flex align-items-center flex-wrap gap-3">
+            <img class="cert-logo" src="../img/ico-barcelona.png" alt="ICAB" onerror="this.src='https://dummyimage.com/120x28/ddd/555&text=ICAB'">
+            <a href="mailto:m.torres@lexandnot.com" class="small text-decoration-none"><i class="bi bi-envelope me-1"></i>m.torres@lexandnot.com</a>
+            <a href="tel:+34600000000" class="small text-decoration-none"><i class="bi bi-telephone me-1"></i>+34 600 000 000</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Miembro 2 -->
+      <div class="row g-4 align-items-center mb-5 flex-row-reverse">
+        <div class="col-lg-5">
+          <img src="https://mexico.unir.net/wp-content/uploads/sites/6/2024/11/tipos-abogados.jpg" class="img-fluid rounded-4 shadow-soft member-photo"
+               alt="Socio Javier López">
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <h2 class="h3 fw-bold mb-0">Javier López</h2>
+            <span class="badge badge-role">Socio · Mercantil & Societario</span>
+          </div>
+          <p class="quote">“Los contratos claros ahorran conflictos y multiplican oportunidades.”</p>
+          <p class="text-muted">
+            Especialista en estructuración societaria, M&A y contratos internacionales. Ha asesorado
+            a startups y pymes en expansiones hacia Centroamérica, con atención a compliance y propiedad intelectual.
+          </p>
+          <div class="mb-3 d-flex flex-wrap gap-2">
+            <span class="skill-pill"><i class="bi bi-briefcase me-1"></i>Constitución de sociedades</span>
+            <span class="skill-pill"><i class="bi bi-shield-check me-1"></i>Compliance</span>
+            <span class="skill-pill"><i class="bi bi-r-square me-1"></i>Marca & PI</span>
+          </div>
+          <div class="timeline">
+            <div class="t-item">
+              <div class="fw-semibold">Socio · Lex&Not</div>
+              <small class="text-muted">2019–Actualidad · Barcelona / Remoto</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">Asesor Legal · Aceleradora Tech</div>
+              <small class="text-muted">2016–2019 · Barcelona</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">LL.M. en Derecho Empresarial</div>
+              <small class="text-muted">2015 · ESADE</small>
+            </div>
+          </div>
+          <div class="mt-3 d-flex align-items-center flex-wrap gap-3">
+            <img class="cert-logo" src="../img/partner3.png" alt="Hacienda" onerror="this.src='https://dummyimage.com/120x28/ddd/555&text=Fiscal'">
+            <a href="mailto:j.lopez@lexandnot.com" class="small text-decoration-none"><i class="bi bi-envelope me-1"></i>j.lopez@lexandnot.com</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Miembro 3 (Notario) -->
+      <div class="row g-4 align-items-center mb-5">
+        <div class="col-lg-5">
+          <img src="https://www.esic.edu/sites/default/files/2023-05/asistente-ejecutivo%20%281%29.jpg" class="img-fluid rounded-4 shadow-soft member-photo"
+               alt="Notaria Andrea Campos">
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <h2 class="h3 fw-bold mb-0">Lic. Andrea Campos</h2>
+            <span class="badge badge-role">Notario · ES & SV</span>
+          </div>
+          <p class="quote">“Cada firma conlleva una responsabilidad: seguridad jurídica sin fronteras.”</p>
+          <p class="text-muted">
+            Notaria con ejercicio coordinado en Barcelona y San Salvador. Amplia experiencia en
+            escrituras, poderes, protocolizaciones y trámites registrales con apostilla.
+          </p>
+          <div class="mb-3 d-flex flex-wrap gap-2">
+            <span class="skill-pill"><i class="bi bi-pen me-1"></i>Escrituras & Poderes</span>
+            <span class="skill-pill"><i class="bi bi-globe me-1"></i>Apostilla & Legalizaciones</span>
+            <span class="skill-pill"><i class="bi bi-building me-1"></i>Registro Propiedad</span>
+          </div>
+          <div class="timeline">
+            <div class="t-item">
+              <div class="fw-semibold">Notario · Lex&Not</div>
+              <small class="text-muted">2021–Actualidad · Barcelona / San Salvador</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">Oficina Notarial Independiente</div>
+              <small class="text-muted">2017–2021 · San Salvador</small>
+            </div>
+            <div class="t-item">
+              <div class="fw-semibold">Posgrado en Notariado</div>
+              <small class="text-muted">2016 · UES</small>
+            </div>
+          </div>
+          <div class="mt-3 d-flex align-items-center flex-wrap gap-3">
+            <img class="cert-logo" src="../img/ico-notaria.png" alt="Cuerpo de Notarios" onerror="this.src='https://dummyimage.com/120x28/ddd/555&text=Notariado'">
+            <a href="mailto:a.campos@lexandnot.com" class="small text-decoration-none"><i class="bi bi-envelope me-1"></i>a.campos@lexandnot.com</a>
+            <a href="tel:+50370000000" class="small text-decoration-none"><i class="bi bi-telephone me-1"></i>+503 7000 0000</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipo de apoyo (parrilla) -->
+      <section class="py-4">
+        <h3 class="fw-bold mb-3">Equipo de apoyo</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0 shadow-soft h-100 text-center">
+              <img src="https://img.freepik.com/fotos-premium/libros-legales-retrato-sonrisa-e-investigacion-abogados-bufete-abogados-administracion-oficina-feliz-o-estudio-aprendizaje-justicia-conocimiento-asesor-financiero-educacion-abogado-o-consultor-hombre-gobierno-mexico_590464-155792.jpg" class="card-img-top member-photo" alt="Paralegal">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Sofía Ramírez</h6>
+                <div class="small text-muted mb-2">Paralegal · Civil</div>
+                <p class="small text-muted mb-0">Gestión documental, agenda procesal y trámites registrales.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0 shadow-soft h-100 text-center">
+              <img src="https://img.freepik.com/fotos-premium/libros-legales-retrato-sonrisa-e-investigacion-abogados-bufete-abogados-administracion-oficina-feliz-o-estudio-aprendizaje-justicia-conocimiento-asesor-financiero-educacion-abogado-o-consultor-hombre-gobierno-mexico_590464-155792.jpg" class="card-img-top member-photo" alt="Paralegal">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Ricardo Peña</h6>
+                <div class="small text-muted mb-2">Paralegal · Mercantil</div>
+                <p class="small text-muted mb-0">Constituciones, marcas, contratos y control de cumplimiento.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0 shadow-soft h-100 text-center">
+              <img src="https://media.istockphoto.com/id/1378824848/es/foto/foto-de-un-grupo-de-abogados-parados-en-la-ciudad.jpg?s=612x612&w=0&k=20&c=92Cr0pNUiL24lI2I8Ub82P6JQeaJvE-0ZCA_pX8plzg=" class="card-img-top member-photo" alt="Asistente Notaría">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Elena Gómez</h6>
+                <div class="small text-muted mb-2">Asistente · Notaría</div>
+                <p class="small text-muted mb-0">Minutas, protocolizaciones, cotejos y coordinación de firmas.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0 shadow-soft h-100 text-center">
+              <img src="https://media.istockphoto.com/id/1378824848/es/foto/foto-de-un-grupo-de-abogados-parados-en-la-ciudad.jpg?s=612x612&w=0&k=20&c=92Cr0pNUiL24lI2I8Ub82P6JQeaJvE-0ZCA_pX8plzg=" class="card-img-top member-photo" alt="Operaciones">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Daniel Ortega</h6>
+                <div class="small text-muted mb-2">Operaciones & Atención</div>
+                <p class="small text-muted mb-0">Atención al cliente, presupuesto y seguimiento post-caso.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nuestros valores -->
+      <section class="py-4">
+        <h3 class="fw-bold mb-3">Nuestros valores</h3>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-soft h-100">
+              <div class="card-body">
+                <h6 class="fw-bold"><i class="bi bi-shield-lock me-1 text-warning"></i>Confidencialidad</h6>
+                <p class="small text-muted mb-0">Protegemos tu información con protocolos internos y acceso restringido.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-soft h-100">
+              <div class="card-body">
+                <h6 class="fw-bold"><i class="bi bi-chat-left-dots me-1 text-warning"></i>Comunicación clara</h6>
+                <p class="small text-muted mb-0">Reportes semanales de avance y un único punto de contacto por caso.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-soft h-100">
+              <div class="card-body">
+                <h6 class="fw-bold"><i class="bi bi-clipboard-check me-1 text-warning"></i>Resultados</h6>
+                <p class="small text-muted mb-0">Estrategia por etapas, objetivos medibles y honorarios transparentes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ del equipo -->
+      <section class="py-4">
+        <h3 class="fw-bold mb-3">Preguntas frecuentes sobre el equipo</h3>
+        <div class="accordion" id="faq-equipo">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fe1">
+                ¿En qué idiomas atiende el equipo?
+              </button>
+            </h2>
+            <div id="fe1" class="accordion-collapse collapse show" data-bs-parent="#faq-equipo">
+              <div class="accordion-body small">
+                Español e inglés. Si necesitas otro idioma, podemos coordinar intérprete profesional.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fe2">
+                ¿Quién será mi contacto durante el caso?
+              </button>
+            </h2>
+            <div id="fe2" class="accordion-collapse collapse" data-bs-parent="#faq-equipo">
+              <div class="accordion-body small">
+                Asignamos un abogado líder y un paralegal de apoyo. Tendrás su correo y teléfono directo.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fe3">
+                ¿Cómo se asigna el notario para mi trámite?
+              </button>
+            </h2>
+            <div id="fe3" class="accordion-collapse collapse" data-bs-parent="#faq-equipo">
+              <div class="accordion-body small">
+                Dependiendo de la sede (Barcelona o San Salvador) y del tipo de documento, coordinamos cita con la notaria Andrea Campos o con colegas colaboradores.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="py-5 text-center bg-light rounded-4 mt-4">
+        <h3 class="fw-bold">Conoce a tu equipo legal</h3>
+        <p class="text-muted">Cuéntanos tu caso y te diremos quiénes te acompañarán en cada etapa.</p>
+        <a href="contacto.html" class="btn btn-primary btn-lg"><i class="bi bi-calendar-check me-1"></i>Agendar consulta</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+     <footer class="py-4 bg-dark text-white text-center">
+    <div class="container small">&copy; <span id="year"></span> RivasCartagena – Bufete de Abogados y Notario</div>
+    <div class="mt-2 small">
+        <a class="text-white text-opacity-75 me-3" href="Paginas/aviso-legal.html">Aviso legal & Privacidad</a>
+        <a class="text-white text-opacity-75" href="Paginas/sedes.html">Sedes</a>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

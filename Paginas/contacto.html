@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contáctanos – RivasCartagena</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .subhero{background: linear-gradient(135deg,#0f172a,#1e293b); color:#fff;}
+    .shadow-soft{box-shadow:0 10px 25px rgba(2,6,23,.08);}
+    .contact-chip{border:1px solid #e5e7eb; border-radius:999px; padding:.35rem .7rem;}
+    .office-photo{height:220px; object-fit:cover;}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html"><i class="bi bi-balance-scale"></i> RivasCartagena</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="equipo.html">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="sedes.html">Sedes</a></li>
+          <li class="nav-item"><a class="nav-link active btn btn-warning text-dark ms-lg-3 px-3" href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="subhero text-center">
+    <div class="container py-5">
+      <h1 class="fw-bold">Contactanos</h1>
+      <p class="mb-0">Contacta con nostros y cuentas tu caso.</p>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- FORMULARIO -->
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-soft">
+            <div class="card-body">
+              <h2 class="h5 fw-bold mb-3">Formulario de contacto</h2>
+              <p class="text-muted small mb-4">
+                Completa los datos y cuéntanos brevemente tu situación. No compartimos tu información con terceros.
+              </p>
+
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Nombre y apellido</label>
+                    <input type="text" class="form-control" name="nombre" required>
+                    <div class="invalid-feedback">Ingresa tu nombre completo.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" name="email" required>
+                    <div class="invalid-feedback">Ingresa un correo válido.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Teléfono</label>
+                    <input type="tel" class="form-control" name="telefono" placeholder="+34 ... / +503 ..." required>
+                    <div class="invalid-feedback">Ingresa un teléfono de contacto.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Sede</label>
+                    <select class="form-select" name="sede" required>
+                      <option value="">Selecciona...</option>
+                      <option>Barcelona, España</option>
+                      <option>San Salvador, El Salvador</option>
+                      <option>Atención online</option>
+                    </select>
+                    <div class="invalid-feedback">Selecciona una sede.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Asunto</label>
+                    <input type="text" class="form-control" name="asunto" placeholder="Ej. Reclamación laboral / Herencia ES–SV" required>
+                    <div class="invalid-feedback">Especifica el asunto.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control" name="mensaje" rows="6" placeholder="Explica brevemente tu caso..." required></textarea>
+                    <div class="invalid-feedback">Describe tu caso.</div>
+                  </div>
+
+                  <!-- Upload simulado (front) -->
+                  <div class="col-12">
+                    <label class="form-label">Adjuntar archivos (opcional)</label>
+                    <input type="file" class="form-control" multiple accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+                    <div class="form-text">Máx. 10 MB por archivo. No subas documentos sensibles sin previa instrucción.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="privacidad" required>
+                      <label class="form-check-label" for="privacidad">
+                        He leído y acepto el <a href="aviso-legal.html" target="_blank">Aviso legal y Privacidad</a>.
+                      </label>
+                      <div class="invalid-feedback">Debes aceptar la política de privacidad.</div>
+                    </div>
+                  </div>
+
+                  <!-- Botones -->
+                  <div class="col-12 d-grid d-sm-flex gap-2">
+                    <button class="btn btn-primary btn-lg" type="submit"><i class="bi bi-send me-1"></i>Enviar</button>
+                    <button class="btn btn-outline-secondary" type="reset"><i class="bi bi-arrow-counterclockwise me-1"></i>Limpiar</button>
+                  </div>
+                  <div class="small text-muted">
+                    *También puedes escribirnos por WhatsApp o email usando las tarjetas de contacto.
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- FAQ CONTACTO -->
+          <div class="card border-0 shadow-soft mt-4">
+            <div class="card-body">
+              <h3 class="h6 fw-bold mb-3">Preguntas frecuentes</h3>
+              <div class="accordion" id="faq-contacto">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fc1">
+                      ¿Cuándo me responden?
+                    </button>
+                  </h2>
+                  <div id="fc1" class="accordion-collapse collapse show" data-bs-parent="#faq-contacto">
+                    <div class="accordion-body small">
+                      Respondemos en un máximo de <strong>24 horas hábiles</strong>. Si marcas el caso como “URGENTE”, te priorizamos según disponibilidad.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fc2">
+                      ¿La primera consulta es gratuita?
+                    </button>
+                  </h2>
+                  <div id="fc2" class="accordion-collapse collapse" data-bs-parent="#faq-contacto">
+                    <div class="accordion-body small">
+                      Sí, la evaluación inicial (hasta 30 min) no tiene costo. Si tu caso requiere estudio documental, te lo diremos antes.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fc3">
+                      ¿Puedo atender todo online?
+                    </button>
+                  </h2>
+                  <div id="fc3" class="accordion-collapse collapse" data-bs-parent="#faq-contacto">
+                    <div class="accordion-body small">
+                      Sí, realizamos <em>videoconsultas</em> y recepción segura de documentos. Para firmas y notariales, confirmamos si la normativa permite modalidad remota.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CONTACTO DIRECTO + MAPA -->
+        <div class="col-lg-5">
+          <!-- Barcelona -->
+          <div class="card border-0 shadow-soft mb-4">
+            <img src="https://media.licdn.com/dms/image/v2/D5612AQFigGe4lft4nQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1686152951449?e=2147483647&v=beta&t=jiPRAcUKZ2cn4T1QwKdEg6esR8yE7JNTIsGS88HAkGE" class="card-img-top office-photo" alt="Oficina Barcelona">
+            <div class="card-body">
+              <h3 class="h6 fw-bold mb-1"><i class="bi bi-geo-alt me-1"></i>Barcelona, España</h3>
+              <div class="small text-muted mb-2">Passeig de Gràcia 100, 08008 Barcelona</div>
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <a class="contact-chip text-decoration-none" href="tel:+34600000000"><i class="bi bi-telephone me-1"></i>+34 600 000 000</a>
+                <a class="contact-chip text-decoration-none" href="https://wa.me/34600000000" target="_blank"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+                <a class="contact-chip text-decoration-none" href="mailto:barcelona@lexandnot.com"><i class="bi bi-envelope me-1"></i>Email</a>
+              </div>
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                <iframe src="https://www.google.com/maps?q=Passeig%20de%20Gr%C3%A0cia%20100,%20Barcelona&output=embed" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- San Salvador -->
+          <div class="card border-0 shadow-soft mb-4">
+            <img src="https://rsanchezarquitectos.com/wp-content/uploads/2021/04/diseno-de-oficina-elegante.jpg" class="card-img-top office-photo" alt="Oficina San Salvador">
+            <div class="card-body">
+              <h3 class="h6 fw-bold mb-1"><i class="bi bi-geo-alt me-1"></i>San Salvador, El Salvador</h3>
+              <div class="small text-muted mb-2">Calle Tal y Tal #123, Col. Escalón, San Salvador</div>
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <a class="contact-chip text-decoration-none" href="tel:+50370000000"><i class="bi bi-telephone me-1"></i>+503 7000 0000</a>
+                <a class="contact-chip text-decoration-none" href="https://wa.me/50370000000" target="_blank"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+                <a class="contact-chip text-decoration-none" href="mailto:sansalvador@lexandnot.com"><i class="bi bi-envelope me-1"></i>Email</a>
+              </div>
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                <iframe src="https://www.google.com/maps?q=Colonia%20Escalon,%20San%20Salvador&output=embed" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tips de documentación -->
+          <div class="card border-0 shadow-soft">
+            <div class="card-body">
+              <h3 class="h6 fw-bold mb-2">Antes de tu cita</h3>
+              <ul class="small text-muted mb-3">
+                <li>Ten a la mano documento de identidad (DNI/NIE, DUI o pasaporte).</li>
+                <li>Reúne documentos clave (contratos, escrituras, resoluciones, correos).</li>
+                <li>Para casos ES–SV, pregunta por <strong>apostilla</strong> y <strong>traducción jurada</strong>.</li>
+              </ul>
+              <a href="servicios.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-journal-text me-1"></i>Ver servicios</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="py-5 text-center">
+      <div class="container">
+        <div class="p-4 border rounded-4 bg-light">
+          <h2 class="h4 fw-bold mb-2">¿Prefieres que te llamemos?</h2>
+          <p class="text-muted mb-3">Déjanos tu teléfono en el formulario y marca “Prefiero llamada”.</p>
+          <a href="#contactForm" class="btn btn-primary"><i class="bi bi-telephone-outbound me-1"></i>Ir al formulario</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-dark text-white text-center">
+    <div class="container small">&copy; <span id="year"></span> RivasCartagena – Bufete de Abogados y Notario</div>
+    <div class="mt-2 small">
+        <a class="text-white text-opacity-75 me-3" href="Paginas/aviso-legal.html">Aviso legal & Privacidad</a>
+        <a class="text-white text-opacity-75" href="Paginas/sedes.html">Sedes</a>
+  </footer>
+
+  <!-- Toast de envío -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">
+          ¡Gracias! Recibimos tu mensaje. Te responderemos en 24 h hábiles.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Validación Bootstrap + Toast (simulación front-end)
+    (function(){
+      const form = document.getElementById('contactForm');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        if (!form.checkValidity()) {
+          form.classList.add('was-validated');
+          return;
+        }
+
+        // Simulación de envío exitoso
+        const toastEl = document.getElementById('successToast');
+        const toast = new bootstrap.Toast(toastEl, { delay: 3500 });
+        toast.show();
+
+        form.reset();
+        form.classList.remove('was-validated');
+      }, false);
+    })();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RivasCartagena – Bufete de Abogados y Notario</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Estilos del sitio -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="shortcut icon" href="img/favicon.png">
+  <meta name="description" content="Bufete de abogados y notario con sedes en Barcelona y San Salvador. Especialistas en civil, mercantil, laboral y notaría.">
+  <style>
+    /* Extras suaves solo para esta página (lo demás en css/style.css) */
+    .hero-img{max-height: 720px; object-fit: cover;}
+    .hero-overlay{position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.6));}
+    .hero-content{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; padding:1rem;}
+    .brand-badges img{height:36px; opacity:.8}
+    .kpi{font-size:2.25rem; font-weight:800;}
+    .feature-icon{width:48px; height:48px; display:grid; place-items:center; border-radius:.75rem; background:#0f172a10;}
+    .post-thumb{height:180px; object-fit:cover;}
+    .partners img{height:40px; opacity:.7; filter:grayscale(1);}
+    .partners img:hover{opacity:1; filter:none;}
+    .shadow-soft{box-shadow:0 10px 25px rgba(2,6,23,.08);}
+    .bg-gradient-primary{background:linear-gradient(135deg,#0f172a,#1e293b); color:#fff;}
+    .link-arrow:hover{transform:translateX(4px)}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-balance-scale me-1"></i> RivasCartagena</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="Paginas/servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="Paginas/equipo.html">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="Paginas/sedes.html">Sedes</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-lg-3 px-3" href="Paginas/contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="position-relative">
+    <img src="https://media.letrap.com.ar/p/27462c0171dfa52a19c5f4b47c85e2f2/adjuntos/349/imagenes/100/011/0100011847/790x0/smart/abogados-y-justicia-abogados-justicia.jpg" class="img-fluid w-100 hero-img" alt="Despacho de abogados">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Tu tranquilidad legal, en buenas manos</h1>
+        <p class="lead mb-4">Atendemos en Barcelona (España) y San Salvador (El Salvador). Derecho civil, mercantil, laboral y notarial.</p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+          <a href="Paginas/servicios.html" class="btn btn-light btn-lg"><i class="bi bi-journal-text me-1"></i> Ver servicios</a>
+          <a href="Paginas/contacto.html" class="btn btn-warning btn-lg text-dark"><i class="bi bi-calendar-check me-1"></i> Agenda tu consulta</a>
+        </div>
+        <div class="brand-badges d-flex flex-wrap gap-4 justify-content-center mt-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Jazm8zhTiUqegc0hSHvjUAnZuvM-oNRLBA&s" alt="Ilustre Colegio Abogados Barcelona">
+          <img src="https://www.asamblea.gob.sv/sites/default/files/2024-08/WhatsApp%20Image%202024-08-19%20at%205.34.33%20PM.jpeg" alt="Federación de Abogados El Salvador">
+          <img src="https://static.grupojoly.com/clip/3758ebdd-8754-44c8-a579-94565fca8047_source-aspect-ratio_1600w_0.jpg" alt="Cuerpo de Notarios">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TIRA CONTACTO RÁPIDO -->
+  <section class="py-3 bg-light border-top border-bottom">
+    <div class="container d-flex flex-wrap gap-3 justify-content-center small">
+      <div><i class="bi bi-telephone me-1"></i>ES: +34 600 000 000</div>
+      <div><i class="bi bi-telephone me-1"></i>SV: +503 7000 0000</div>
+      <div><i class="bi bi-envelope me-1"></i> contacto@lexandnot.com</div>
+      <div><i class="bi bi-clock me-1"></i> Lun–Vie 9:00–18:00</div>
+    </div>
+  </section>
+
+  <!-- ÁREAS CLAVE -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Áreas clave</h2>
+        <p class="text-muted mb-0">Soluciones legales para personas y empresas, en dos jurisdicciones.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-house-door fs-4"></i></div>
+              <h5>Civil & Familia</h5>
+              <p class="text-muted small">Herencias, divorcios, arrendamientos, reclamaciones por daños.</p>
+              <a href="Paginas/servicios.html#civil" class="stretched-link">Más info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-briefcase fs-4"></i></div>
+              <h5>Mercantil & Societario</h5>
+              <p class="text-muted small">Constitución de sociedades, contratos, marcas, M&A.</p>
+              <a href="Paginas/servicios.html#mercantil" class="stretched-link">Más info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-people fs-4"></i></div>
+              <h5>Laboral</h5>
+              <p class="text-muted small">Despidos, conciliaciones, seguridad social, auditorías laborales.</p>
+              <a href="Paginas/servicios.html#laboral" class="stretched-link">Más info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-pen fs-4"></i></div>
+              <h5>Notariales</h5>
+              <p class="text-muted small">Poderes, escrituras, autenticaciones y protocolizaciones.</p>
+              <a href="Paginas/servicios.html#notaria" class="stretched-link">Más info</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="row text-center mt-5 g-4">
+        <div class="col-6 col-lg-3">
+          <div class="kpi">+1.2k</div>
+          <div class="text-muted">Clientes atendidos</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="kpi">96%</div>
+          <div class="text-muted">Satisfacción</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="kpi">15</div>
+          <div class="text-muted">Años de experiencia</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="kpi">2</div>
+          <div class="text-muted">Sedes activas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASOS DESTACADOS -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3">
+        <h2 class="fw-bold mb-0">Resultados recientes</h2>
+        <a href="Paginas/servicios.html" class="small text-decoration-none link-arrow d-inline-flex align-items-center">
+          Ver detalles <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img src="https://losabogadoslaborales.cl/wp-content/uploads/2023/04/20220113161142_imagen.jpeg" class="card-img-top" alt="Caso 1">
+            <div class="card-body">
+              <h5>Reclamación laboral transfronteriza</h5>
+              <p class="text-muted small mb-2">Empleado desplazado de Barcelona a San Salvador.</p>
+              <ul class="small mb-0">
+                <li>Indemnización de 28,000 €.</li>
+                <li>Acuerdo extrajudicial en 45 días.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img src="https://www.65ymas.com/uploads/s1/26/61/92/como-se-pueden-calcular-los-honorarios-de-un-abogado.jpeg" class="card-img-top" alt="Caso 2">
+            <div class="card-body">
+              <h5>Herencia con bienes en dos países</h5>
+              <p class="text-muted small mb-2">Coordinación notarial ES–SV.</p>
+              <ul class="small mb-0">
+                <li>Protocolización y partición en 60 días.</li>
+                <li>Optimización fiscal del 12%.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img src="https://i0.wp.com/notarios.sv/wp-content/uploads/2024/05/image.png?fit=612%2C391&ssl=1" >
+            <div class="card-body">
+              <h5>Constitución de filial salvadoreña</h5>
+              <p class="text-muted small mb-2">Startup tecnológica de Barcelona.</p>
+              <ul class="small mb-0">
+                <li>Sociedad inscrita en 9 días hábiles.</li>
+                <li>Contratos y compliance listos para operar.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Así trabajamos</h2>
+        <p class="text-muted mb-0">Claridad, comunicación y estrategia.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <span class="badge bg-dark mb-2">1</span>
+              <h5>Diagnóstico gratuito</h5>
+              <p class="text-muted small mb-0">Revisión inicial de tu caso (30 min). Definimos objetivos y viabilidad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <span class="badge bg-dark mb-2">2</span>
+              <h5>Estrategia y presupuesto</h5>
+              <p class="text-muted small mb-0">Plan de acción por etapas, honorarios transparentes y cronograma.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <div class="card-body">
+              <span class="badge bg-dark mb-2">3</span>
+              <h5>Ejecución y seguimiento</h5>
+              <p class="text-muted small mb-0">Gestiones legales y notariales con reporte semanal de avances.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS (carousel) -->
+  <section class="py-5 bg-gradient-primary">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Testimonios</h2>
+        <p class="text-white-50 mb-0">Historias reales de clientes satisfechos.</p>
+      </div>
+
+      <div id="tcarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="card border-0 shadow-soft mx-auto" style="max-width:800px">
+              <div class="card-body">
+                <p class="mb-2">“Gestión impecable de mi herencia entre España y El Salvador.”</p>
+                <div class="small text-muted">— Marta G., Barcelona</div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="card border-0 shadow-soft mx-auto" style="max-width:800px">
+              <div class="card-body">
+                <p class="mb-2">“Constituyeron mi empresa y dejaron todo el paquete legal y laboral listo.”</p>
+                <div class="small text-muted">— Carlos R., San Salvador</div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="card border-0 shadow-soft mx-auto" style="max-width:800px">
+              <div class="card-body">
+                <p class="mb-2">“Comunicación clara y resultados rápidos en mi reclamación laboral.”</p>
+                <div class="small text-muted">— Laura V., Barcelona</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#tcarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#tcarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG / RECURSOS -->
+  <section class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3">
+        <h2 class="fw-bold mb-0">Guías y recursos</h2>
+        <a href="Paginas/servicios.html" class="small text-decoration-none link-arrow d-inline-flex align-items-center">
+          Ver más <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img class="post-thumb card-img-top" src="https://s03.s3c.es/imag/_v0/1200x655/5/0/c/despido-causas-dreamstime.jpg" alt="Reclamar despido">
+            <div class="card-body">
+              <h5 class="card-title">Cómo reclamar un despido </h5>
+              <p class="card-text small text-muted">Plazos, documentos y pasos para iniciar tu reclamación en España o El Salvador.</p>
+              <a href="Paginas/contacto.html" class="small">Necesito ayuda profesional</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img class="post-thumb card-img-top" src="https://hereditasabogados.com/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-26-at-12.49.11-2.jpeg" alt="Herencias internacionales">
+            <div class="card-body">
+              <h5 class="card-title">Herencias con bienes en dos países</h5>
+              <p class="card-text small text-muted">Qué documentos exige cada registro y cómo ahorrar tiempo y costes.</p>
+              <a href="Paginas/servicios.html#civil" class="small">Ver servicios de sucesiones</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-soft">
+            <img class="post-thumb card-img-top" src="https://elsalvadoreshermoso.com/wp-content/uploads/2021/09/cnr-santa-tecla-la-libertad.jpg" alt="Abrir empresa">
+            <div class="card-body">
+              <h5 class="card-title">Abrir empresa en SV con matriz en E    S</h5>
+              <p class="card-text small text-muted">Checklist societario, fiscal y laboral para comenzar sin riesgos.</p>
+              <a href="Paginas/servicios.html#mercantil" class="small">Ver paquete de constitución</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Partners -->
+      <div class="partners d-flex flex-wrap justify-content-center gap-4 mt-5">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsd1mZeNZIvgIF4FTKjXBUTb9pwGHkWu4Xfg&s" alt="Registro Mercantil">
+        <img src="https://yt3.googleusercontent.com/SW4A4sPZYX5N08G_TDejX1Vo2ys7yKJTgzBTHAcjQVB3iGnOjepbOAd-mDfsfQfVW7PS2AvS=s900-c-k-c0x00ffffff-no-rj" alt="Seguridad Social">
+        <img src="https://play-lh.googleusercontent.com/Z_M1WEpTvjRi5FjTz9mHTCk1td96MfJhPnhYQ5xatkqajtBqf-PO5R_dtr4rgJr46w" alt="Agencia Tributaria">
+        <img src="https://www.cnr.gob.sv/wp-content/uploads/2025/02/CNR_Instituto-PI_FullColor_RGB.png" alt="CNR">
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Preguntas frecuentes</h2>
+        <p class="text-muted mb-0">Resolvemos las dudas más comunes antes de tu cita.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-8 mx-auto">
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">
+                  ¿La primera consulta tiene costo?
+                </button>
+              </h2>
+              <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                <div class="accordion-body small">La evaluación inicial (hasta 30 min) es gratuita y sin compromiso. Si tu caso requiere estudio de documentos, te lo indicamos antes.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">
+                  ¿Trabajan asuntos que involucren a ambos países?
+                </button>
+              </h2>
+              <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body small">Sí. Coordinamos actuaciones en Barcelona y San Salvador: herencias, sociedades, reclamaciones laborales, apostillas y más.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">
+                  ¿Cómo se calculan los honorarios?
+                </button>
+              </h2>
+              <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body small">Usamos presupuestos cerrados por etapa. Sin sorpresas: sabrás qué incluye cada fase y los plazos aproximados.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="py-5 bg-primary text-white text-center">
+    <div class="container">
+      <h2 class="fw-bold">Agenda una consulta inicial</h2>
+      <p class="mb-4">Cuéntanos tu caso hoy y te orientamos en 24 h hábiles.</p>
+      <a href="Paginas/contacto.html" class="btn btn-light btn-lg">Contactar ahora</a>
+    </div>
+  </section>
+
+  <!-- FOOTER --> 
+  <footer class="py-4 bg-dark text-white text-center">
+    <div class="container small">&copy; <span id="year"></span> RivasCartagena – Bufete de Abogados y Notario</div>
+    <div class="mt-2 small">
+        <a class="text-white text-opacity-75 me-3" href="Paginas/aviso-legal.html">Aviso legal & Privacidad</a>
+        <a class="text-white text-opacity-75" href="Paginas/sedes.html">Sedes</a>
+      </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
